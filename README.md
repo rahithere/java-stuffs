@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/rahithere/java-stuffs/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/rahithere/java-stuffs/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/rahithere/java-stuffs/tree/master/0645-set-mismatch) |
+| [1200-minimum-absolute-difference](https://github.com/rahithere/java-stuffs/tree/master/1200-minimum-absolute-difference) |
 ## Hash Table
 |  |
 | ------- |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/rahithere/java-stuffs/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/rahithere/java-stuffs/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0645-set-mismatch](https://github.com/rahithere/java-stuffs/tree/master/0645-set-mismatch) |
+| [1200-minimum-absolute-difference](https://github.com/rahithere/java-stuffs/tree/master/1200-minimum-absolute-difference) |
 ## Two Pointers
 |  |
 | ------- |
