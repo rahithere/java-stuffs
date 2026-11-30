@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/rahithere/java-stuffs/tree/master/0041-first-missing-positive) |
+| [0164-maximum-gap](https://github.com/rahithere/java-stuffs/tree/master/0164-maximum-gap) |
 | [0268-missing-number](https://github.com/rahithere/java-stuffs/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/rahithere/java-stuffs/tree/master/0287-find-the-duplicate-number) |
 | [0414-third-maximum-number](https://github.com/rahithere/java-stuffs/tree/master/0414-third-maximum-number) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/rahithere/java-stuffs/tree/master/0164-maximum-gap) |
 | [0268-missing-number](https://github.com/rahithere/java-stuffs/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/rahithere/java-stuffs/tree/master/0414-third-maximum-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/rahithere/java-stuffs/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -48,9 +50,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Pigeonhole Principle
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/rahithere/java-stuffs/tree/master/0164-maximum-gap) |
 | [0287-find-the-duplicate-number](https://github.com/rahithere/java-stuffs/tree/master/0287-find-the-duplicate-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/rahithere/java-stuffs/tree/master/0287-find-the-duplicate-number) |
+## Bucket Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/rahithere/java-stuffs/tree/master/0164-maximum-gap) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/rahithere/java-stuffs/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
