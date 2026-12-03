@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/rahithere/java-stuffs/tree/master/0287-find-the-duplicate-number) |
+| [0344-reverse-string](https://github.com/rahithere/java-stuffs/tree/master/0344-reverse-string) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -66,4 +67,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/rahithere/java-stuffs/tree/master/0164-maximum-gap) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/rahithere/java-stuffs/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
